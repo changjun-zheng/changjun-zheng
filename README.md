@@ -2,11 +2,11 @@
 
 <!-- Animated Header (Typing Mode from awesome-github-profile-readme) -->
 <a href="https://github.com/changjun-zheng">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=2F81F7&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=85&lines=Hi%2C+I'm+Changjun+Zheng+(%E5%B0%8F%E5%B0%8F%E6%94%BE%E8%88%9F)+%F0%9F%91%8B;Java+Backend+%C3%97+AI+Agent+Engineering+%7C+%E7%94%A8+Java+%E6%8A%8A+Agent+%E8%B7%91%E8%B5%B7%E6%9D%A5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=80&lines=Hi%2C+I'm+Changjun+Zheng+%F0%9F%91%8B;Java+Backend+%C3%97+AI+Agent+Engineering" alt="Typing SVG" />
 </a>
 
 <p>
-  <strong>2028 届软件工程本科生 · Java 后端开发 × AI Agent 落地实践者</strong><br/>
+  <strong>小小放舟 · 2028 届软件工程本科生 · 用 Java 把 Agent 跑起来</strong><br/>
   <sub>不吹不编，用代码、实验与真实踩坑验证每一条技术结论 · 每天进步一点点</sub>
 </p>
 
