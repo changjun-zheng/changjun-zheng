@@ -1,10 +1,10 @@
 <div align="center">
   <a href="https://github.com/changjun-zheng">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=76&lines=Hi%2C+I'm+Changjun+%F0%9F%91%8B;Java+Backend+%C3%97+AI+Agent" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=76&lines=Hi%2C+I'm+Changjun Zheng+%F0%9F%91%8B;Java+Backend+%C3%97+AI+Agent" alt="Typing SVG" />
   </a>
 </div>
 
-2028 届软件工程专业大三在读（小小放舟），目前在学习 **Java 后端开发**，也在尝试把 **AI Agent / RAG** 结合到自己的练手项目里。
+2028 届软件工程专业大三在读，目前在学习 **Java 后端开发**，也在尝试把 **AI Agent / RAG** 结合到自己的练手项目里。
 
 - 🌱 **正在学习**：Java 21、Spring 生态、数据库中间件，以及基于 Spring AI / LangChain4j 的本地 RAG 与 Agent 实践
 - 🔨 **最近在做**：[JobPilot](https://github.com/changjun-zheng/JobPilot)（求职向 RAG 练手项目）、[Campus-Link](https://github.com/changjun-zheng/Campus-Link)（校园交流论坛）
